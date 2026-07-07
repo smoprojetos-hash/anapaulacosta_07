@@ -4,7 +4,7 @@ Este é um repositório de teste para aprender o fluxo de Pull Requests no GitHu
 
 ## Sobre
 
-Esse repositorio foi criado para pratica de contribuições open source, incluindo
+Esse repositório foi criado para prática de contribuições open source, incluindo
 a criação de branches, commits e pull requests.
 
 ## Como contribuir
